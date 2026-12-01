@@ -49,7 +49,7 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .chip:hover{border-color:var(--mute)}
 .chip[aria-pressed=true]{background:var(--tile);border-color:var(--tile);color:var(--ink);font-weight:500}
 .chip:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
-.sec h2{font-size:clamp(22px,2.4vw,26px);line-height:1.25;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sec h2{margin-bottom:18px;font-size:clamp(22px,2.4vw,26px);line-height:1.25;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .sec .sub{color:var(--mute);margin:6px 0 20px;max-width:64ch;padding-bottom:16px;border-bottom:1px solid var(--rule)}
 .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media(max-width:760px){.list{grid-template-columns:1fr}}
@@ -120,11 +120,11 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 <div class="band bar"><div class="wrap barrow"><div class="chips" id="chips"><span>Topics</span></div><input id="q" type="search" placeholder="Search by keyword, guest or company" aria-label="Search points" autocomplete="off"></div></div>
 
 <main>
-<section class="band sec" id="insights"><div class="wrap"><h2>Patterns and benchmarks</h2><p class="sub">Benchmarks and patterns from guests' own companies and from Lenny's studies: where early customers come from, how buyers decide, and what conversion rates to expect.</p><div class="list" id="l-ins"></div></div></section>
-<section class="band sec" id="playbooks" style="padding-top:0"><div class="wrap"><h2>Proven strategies</h2><p class="sub">Steps guests took, with the numbers they reported.</p><div class="list" id="l-win"></div></div></section>
-<section class="band sec" id="failures" style="padding-top:0"><div class="wrap"><h2>Costly mistakes</h2><p class="sub">Mistakes guests made themselves or saw at companies they advised or invested in.</p><div class="list" id="l-fail"></div></div></section>
+<section class="band sec" id="insights"><div class="wrap"><h2>Patterns and benchmarks</h2><div class="list" id="l-ins"></div></div></section>
+<section class="band sec" id="playbooks" style="padding-top:0"><div class="wrap"><h2>Proven strategies</h2><div class="list" id="l-win"></div></div></section>
+<section class="band sec" id="failures" style="padding-top:0"><div class="wrap"><h2>Costly mistakes</h2><div class="list" id="l-fail"></div></div></section>
 
-<section class="band sec" style="padding-top:0"><div class="wrap"><h2>Open debates</h2><p class="sub">On these three questions, guests give opposite advice. Each card shows both positions.</p>
+<section class="band sec" style="padding-top:0"><div class="wrap"><h2>Open debates</h2>
 <div class="dis">
 <div><h3>Upside versus risk reduction</h3><p>Jen Abel: the largest enterprises, such as Walmart, NVIDIA and Tesla, adopt early because they need any edge ("alpha") to stay number one.</p><p>Jeanne DeWitt Grosser: about 80% of buyers buy to avoid pain or risk. Pitches about what the product could make possible mostly appeal to other founders.</p><p class="tag"><a href="https://www.lennysnewsletter.com/p/the-enterprise-sales-playbook-1m-to-10m-arr">Abel</a> · <a href="https://www.lennysnewsletter.com/p/what-world-class-gtm-looks-like-in">Grosser</a></p></div>
 <div><h3>Market trend versus differentiation</h3><p>Andy Raskin: open on the shift from the "old game" to the "new game", and show that the winners are already playing the new one.</p><p>April Dunford: "Data is exponentially growing... all of my competitors could say that." A trend sets you apart only when you are the only new option.</p><p class="tag"><a href="https://www.lennysnewsletter.com/p/the-power-of-strategic-narrative">Raskin</a> · <a href="https://www.youtube.com/watch?v=-VqmFI9vY7w">Dunford</a></p></div>
